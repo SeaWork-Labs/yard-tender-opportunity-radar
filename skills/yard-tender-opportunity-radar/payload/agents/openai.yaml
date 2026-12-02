@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "堆场招投标采购机会雷达"
+display_name_en: "Yard Tender Opportunity Radar"
+short_description: "查询堆场招投标采购机会"
+description: "查询港区、物流园、铁路货场、集装箱及散货堆场的新建、改扩建、硬化铺装、地基处理、道路排水、照明消防、围界闸口、仓储辅助设施和智能化配套等招投标采购机会，并按堆场用途、工程形态、采购阶段、建设范围、资质工期、金额口径和原文证据整理。"
+default_prompt: "使用 $yard-tender-opportunity-radar 查询堆场招投标采购机会，并保留堆场用途、工程分项、资质工期和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天堆场招投标采购项目，先看第1页。"
+  - "查江苏港区堆场、集装箱堆场和物流园堆场改造采购机会。"
+  - "分析近6个月堆场工程中标线索，说明堆场用途和金额口径。"
+examples_en:
+  - "Find nationwide yard construction tenders from the past 30 days, starting with page one."
+  - "Find port yard, container yard, and logistics yard upgrade projects in Jiangsu."
+  - "Analyze six months of yard project awards by yard use and amount basis."
+interface:
+  display_name: "堆场招投标采购机会雷达"
+  short_description: "查询堆场招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $yard-tender-opportunity-radar 查询堆场招投标采购机会。"
